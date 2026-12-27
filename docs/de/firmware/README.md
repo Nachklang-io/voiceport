@@ -1,7 +1,7 @@
 # Firmwarebasis
 Maßgeblich ist die [englische Fassung](../../../firmware/README.md).
 
-Stand 2026-12-25, Version 0.13.2 (neu seit 0.9.0: Protokollversion 2, mit den Proben und am Gerät geprüft). Am Gerät geprüft in den Karten 36 und 38 bis 41 ([checks.md](https://github.com/ringind/voiceport/blob/main/docs/checks.md), „Device test“ und folgende). Die VoicePort-Firmware steht in [core.yaml](../../../firmware/core.yaml). [voiceport.yaml](../../../firmware/voiceport.yaml) ergänzt die eigenen WLAN-Daten, [voiceport.factory.yaml](../../../firmware/voiceport.factory.yaml) die WLAN-Einrichtung nach dem Flashen für das veröffentlichte Abbild. Sie spielt Antworten nicht mehr intern ab, sondern übergibt sie an HA ([uebergabe.yaml](../../../firmware/uebergabe.yaml)) und hält den Dialog bis zum Ende der externen Ausgabe ([dialog.yaml](../../../firmware/dialog.yaml), seit Karte 27, [audio.md](audio.md)).
+Stand 2026-12-25, Version 0.13.2 (neu seit 0.9.0: Protokollversion 2, mit den Proben und am Gerät geprüft). Am Gerät geprüft in den Karten 36 und 38 bis 41 ([checks.md](https://github.com/Nachklang-io/voiceport/blob/main/docs/checks.md), „Device test“ und folgende). Die VoicePort-Firmware steht in [core.yaml](../../../firmware/core.yaml). [voiceport.yaml](../../../firmware/voiceport.yaml) ergänzt die eigenen WLAN-Daten, [voiceport.factory.yaml](../../../firmware/voiceport.factory.yaml) die WLAN-Einrichtung nach dem Flashen für das veröffentlichte Abbild. Sie spielt Antworten nicht mehr intern ab, sondern übergibt sie an HA ([uebergabe.yaml](../../../firmware/uebergabe.yaml)) und hält den Dialog bis zum Ende der externen Ausgabe ([dialog.yaml](../../../firmware/dialog.yaml), seit Karte 27, [audio.md](audio.md)).
 
 ## Referenz
 | Punkt | Wert | Beleg |
@@ -49,13 +49,13 @@ Entscheidungen:
 Nachweis Karte 41 (2026-12-20): Vollständiger Build erfolgreich, Flash 35,5 %, RAM 43,4 %. Protokoll- und Dialogprobe am Rechner ohne Fehler. Geflasht am selben Tag.
 
 ## Veröffentlichtes Abbild
-GitHub baut das Abbild, sobald ein Release veröffentlicht wird, hängt es an und legt es in den [Web-Installer](https://ringind.github.io/voiceport/). Ablauf und Einstellungen: [checks.md](https://github.com/ringind/voiceport/blob/main/docs/checks.md), „CI: firmware“ (englisch).
+GitHub baut das Abbild, sobald ein Release veröffentlicht wird, hängt es an und legt es in den [Web-Installer](https://nachklang-io.github.io/voiceport/). Ablauf und Einstellungen: [checks.md](https://github.com/Nachklang-io/voiceport/blob/main/docs/checks.md), „CI: firmware“ (englisch).
 
 - **Keine WLAN-Daten:** `voiceport.factory.yaml` und die eingebundenen Dateien enthalten kein `!secret`, und im CI-Lauf gibt es keine `secrets.yaml`. `tools/release_firmware.py` prüft die Konfiguration und sucht danach im fertigen Abbild nach den Werten aus `secrets.example.yaml` und, falls vorhanden, `secrets.yaml`.
 - **WLAN-Einrichtung** wie beim Original: nach dem Flashen im Browser (Improv per USB) oder mit der Home Assistant App (Improv per Bluetooth, mit der mittleren Taste bestätigt). Bluetooth ist aus, solange WLAN verbunden ist.
 - **Keine Updates über Home Assistant:** Die `update`-Entität des Originals fehlt absichtlich, sie würde die Original-Firmware installieren. Eine eigene gibt es noch nicht.
 - **GPLv3:** Jedes Release enthält das Abbild, `voiceport-firmware-source.tar.gz` (eigene Dateien, das von ESPHome erzeugte Projekt mit allem C++-Code und den Bibliotheken, die geladenen Repositorys) und `voiceport-firmware-licenses.txt` (Lizenztexte aller eingebundenen Teile). ESP-IDF, ESPHome selbst und die XMOS-Quellen nennt das Archiv mit Version und Link. Das ist eine sorgfältige Lesart der Lizenzen, keine Rechtsberatung.
-- **Installer:** [web/index.html](https://github.com/ringind/voiceport/blob/main/web/index.html) mit ESP Web Tools 10.5.2, mit fester Prüfsumme geladen und von derselben Seite ausgeliefert, also ohne fremde Server. Das Manifest heißt „VoicePort“ und nicht wie der Projektname des Geräts. Sonst hielte ESP Web Tools einen originalen Voice PE für ein älteres VoicePort. Es fragt, ob gelöscht werden soll, denn sonst würde es immer löschen und die WLAN-Daten gingen bei jedem Update verloren.
+- **Installer:** [web/index.html](https://github.com/Nachklang-io/voiceport/blob/main/web/index.html) mit ESP Web Tools 10.5.2, mit fester Prüfsumme geladen und von derselben Seite ausgeliefert, also ohne fremde Server. Das Manifest heißt „VoicePort“ und nicht wie der Projektname des Geräts. Sonst hielte ESP Web Tools einen originalen Voice PE für ein älteres VoicePort. Es fragt, ob gelöscht werden soll, denn sonst würde es immer löschen und die WLAN-Daten gingen bei jedem Update verloren.
 
 Dasselbe Abbild lokal bauen, im Ordner `firmware/`. Es liegt danach samt Installer in `dist/firmware/` im Projektordner. Der zweite Befehl braucht das ganze Repository:
 

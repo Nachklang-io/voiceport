@@ -196,11 +196,11 @@ Suche deinen Player in der [Tabelle](#welche-player-funktionieren). Er passt, we
 **Über den Marketplace** (empfohlen):
 
 1. Einmalig GitHub verbinden, falls noch nicht geschehen: **Einstellungen > Geräte & Dienste > Marketplace**, Dreipunktmenü, **Neu konfigurieren**. Der Marketplace verlangt das für Repositorys außerhalb seines Katalogs.
-2. [VoicePort im Marketplace öffnen](https://my.home-assistant.io/redirect/hacs_repository/?owner=ringind&repository=voiceport&category=integration) anklicken. Falls der Link nicht geht: **Einstellungen > Marketplace**, oben rechts **Über Link hinzufügen**, `https://github.com/ringind/voiceport` eintragen, Typ Integration.
+2. [VoicePort im Marketplace öffnen](https://my.home-assistant.io/redirect/hacs_repository/?owner=Nachklang-io&repository=voiceport&category=integration) anklicken. Falls der Link nicht geht: **Einstellungen > Marketplace**, oben rechts **Über Link hinzufügen**, `https://github.com/Nachklang-io/voiceport` eintragen, Typ Integration.
 3. VoicePort öffnen und **Installieren** wählen.
 4. Home Assistant neu starten.
 
-**Von Hand** (ohne Marketplace): `voiceport.zip` aus dem [neuesten Release](https://github.com/ringind/voiceport/releases/latest) in den Ordner `custom_components/voiceport` im Konfigurationsordner von Home Assistant entpacken. Danach muss es die Datei `custom_components/voiceport/manifest.json` geben. Home Assistant neu starten.
+**Von Hand** (ohne Marketplace): `voiceport.zip` aus dem [neuesten Release](https://github.com/Nachklang-io/voiceport/releases/latest) in den Ordner `custom_components/voiceport` im Konfigurationsordner von Home Assistant entpacken. Danach muss es die Datei `custom_components/voiceport/manifest.json` geben. Home Assistant neu starten.
 
 **Fertig, wenn** VoicePort unter **Einstellungen > Geräte & Dienste > Integration hinzufügen** erscheint.
 
@@ -219,13 +219,13 @@ Suche deinen Player in der [Tabelle](#welche-player-funktionieren). Er passt, we
 **Dieser Schritt ersetzt die Original-Firmware.** Lies vorher [Zurück zur Original-Firmware](#zurück-zur-original-firmware). Die Installation des veröffentlichten Abbilds hat bei unserem Voice PE geklappt, ausgehend von der Original-Firmware 26.9.0.
 
 1. Den Voice PE per USB an den Rechner anschließen.
-2. Den [VoicePort-Installer](https://ringind.github.io/voiceport/) in Chrome oder Edge öffnen.
+2. Den [VoicePort-Installer](https://nachklang-io.github.io/voiceport/) in Chrome oder Edge öffnen.
 3. **Install VoicePort** wählen, den Anschluss des Voice PE auswählen und den Schritten folgen. Kabel bis zum Ende nicht trennen.
 4. Auf Nachfrage Name und Passwort deines WLANs eingeben. Sie gehen über das Kabel direkt an den Voice PE. Hast du die Frage verpasst, richtest du das WLAN wie bei einem neuen Voice PE mit der Home Assistant App über Bluetooth ein.
 5. Warten, bis der Voice PE in Home Assistant wieder verfügbar ist. Name und Entitäten bleiben erhalten.
 6. Meldet ESPHome, das Gerät habe die Verschlüsselung deaktiviert, bestätige das. Es liegt daran, dass der erste Start die alten Einstellungen löschen kann, auch den Schlüssel von Home Assistant. Home Assistant setzt danach von selbst einen neuen.
 
-**Fertig, wenn** der Voice PE in Home Assistant wieder verfügbar ist. Klappt der Installer bei dir nicht, lade `voiceport-voice-pe.factory.bin` aus dem [neuesten Release](https://github.com/ringind/voiceport/releases/latest) und installiere diese Datei mit [ESPHome Web](https://web.esphome.io/), oder [baue die Firmware selbst](#firmware-selbst-bauen).
+**Fertig, wenn** der Voice PE in Home Assistant wieder verfügbar ist. Klappt der Installer bei dir nicht, lade `voiceport-voice-pe.factory.bin` aus dem [neuesten Release](https://github.com/Nachklang-io/voiceport/releases/latest) und installiere diese Datei mit [ESPHome Web](https://web.esphome.io/), oder [baue die Firmware selbst](#firmware-selbst-bauen).
 
 ### 5. Aktivierungswörter wählen und Antwort testen
 1. Auf der Geräteseite des Voice PE **Aktivierungswort** und, wenn gewünscht, **Aktivierungswort 2** wählen. Nach dem ersten Flashen gilt „Okay Nabu“.
@@ -239,7 +239,7 @@ Suche deinen Player in der [Tabelle](#welche-player-funktionieren). Er passt, we
 **Auf Wunsch, Sprechen ohne Pause:** Unter **Einstellungen > System > Labs** die Funktion **Next-generation voice** einschalten. Dann musst du den Ton nicht mehr abwarten. Mit Home Assistant OS wird die App „Voice Support“ dabei von selbst installiert, bei einem Container musst du sie selbst betreiben ([Anleitung](https://www.home-assistant.io/integrations/voice_support/)). Sie lädt zuerst etwa 174 MB und prüft „Okay Nabu“, „Hey Jarvis“ und „Hey Mycroft“. Ist ein anderes Wort aktiv, bleibt es bei Ton und kurzer Pause.
 
 ## Firmware selbst bauen
-Nur nötig, wenn du die Firmware ändern oder das fertige Abbild nicht verwenden willst. Du brauchst macOS oder Linux, [uv](https://docs.astral.sh/uv/), `git` und rund 5 GB Platz. Der erste Build dauerte im Test etwa 15 Minuten. `voiceport-firmware.zip` aus dem [neuesten Release](https://github.com/ringind/voiceport/releases/latest) entpacken oder dieses Repository klonen. Dann im Ordner `firmware/`:
+Nur nötig, wenn du die Firmware ändern oder das fertige Abbild nicht verwenden willst. Du brauchst macOS oder Linux, [uv](https://docs.astral.sh/uv/), `git` und rund 5 GB Platz. Der erste Build dauerte im Test etwa 15 Minuten. `voiceport-firmware.zip` aus dem [neuesten Release](https://github.com/Nachklang-io/voiceport/releases/latest) entpacken oder dieses Repository klonen. Dann im Ordner `firmware/`:
 
 1. WLAN-Daten anlegen und in `secrets.yaml` eintragen. Bei dieser Variante kommen sie nur aus dieser Datei, eine Einrichtung per Bluetooth oder App gibt es nicht.
 
@@ -309,7 +309,7 @@ Danach geht es mit Punkt 5 von [Schritt 4](#4-firmware-installieren) weiter.
 **Kurz:** Willst du nichts flashen oder hast du andere Satelliten, nimm hass-tts-relay. Hast du einen Voice PE und sind dir Rückfragen, Fehleranzeige oder ein einfacher Player wichtig, nimm VoicePort. Nutze nicht beide für denselben Voice PE.
 
 ## Aktualisieren
-Was sich ändert und ob die Firmware betroffen ist, steht im [Änderungsverlauf](docs/de/CHANGELOG.md) und beim jeweiligen [Release](https://github.com/ringind/voiceport/releases).
+Was sich ändert und ob die Firmware betroffen ist, steht im [Änderungsverlauf](docs/de/CHANGELOG.md) und beim jeweiligen [Release](https://github.com/Nachklang-io/voiceport/releases).
 
 1. **Integration:** Player, Sprachlautstärke und Optionen bleiben erhalten.
    - VoicePort unter **Einstellungen > Marketplace** öffnen. Gibt es eine neue Version, steht dort **Update verfügbar**. **Aktualisieren** wählen und bestätigen.

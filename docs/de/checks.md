@@ -23,7 +23,7 @@ Datei `custom_components/voiceport/manifest.json`.
 | `domain` | Gleich Ordnername, eindeutig, später nicht änderbar | `voiceport` (in Core 2026.12.2 nicht vorhanden) | M, H | `tests/test_manifest.py` |
 | `name` | Text, Produktname ohne Zusatz „Local“ | `VoicePort` | M, H | `tests/test_manifest.py` |
 | `version` | Bei Custom Integrationen Pflicht, gültig für AwesomeVersion (z. B. SemVer). Ohne gültige Version lädt HA die Integration nicht | SemVer, Schema siehe „Pakete“ | M, H, L | `tests/test_manifest.py` |
-| `documentation` | https-URL, nicht unter www.home-assistant.io/integrations | `https://github.com/ringind/voiceport` | H | gesetzt, Repo öffentlich |
+| `documentation` | https-URL, nicht unter www.home-assistant.io/integrations | `https://github.com/Nachklang-io/voiceport` | H | gesetzt, Repo öffentlich |
 | `codeowners` | Liste, laut hassfest vorhanden. Eigener GitHub-Name empfohlen | `["@ringind"]` | M, H | `tests/test_manifest.py` |
 | `iot_class` | Einer der sechs Werte aus M, fehlt er, meldet hassfest einen Fehler | `local_push`, siehe unten | M, H | `tests/test_manifest.py` |
 
@@ -107,9 +107,9 @@ Nicht durch Dateien im Projekt erfüllbar. Nachweis jeweils über GitHub, Ausfü
 | Beschreibung und Topics gesetzt | Pflicht | G, V | erfüllt 2026-12-19 |
 | Issues aktiviert, Repo nicht archiviert | Pflicht für bestandene HACS Action | D, V | erfüllt 2026-12-19 |
 | Lizenz gewählt, von GitHub erkannt und OSI-anerkannt. Auswahl trifft der Eigentümer | Pflicht für bestandene HACS Action | D, V | erfüllt 2026-12-19: MIT, siehe „Releases“ |
-| hassfest auf GitHub grün (`.github/workflows/hassfest.yml`) | Nachweis | F | [neueste Läufe](https://github.com/ringind/voiceport/actions/workflows/hassfest.yml) |
-| Tests auf GitHub grün (`.github/workflows/tests.yml`) | Nachweis | eigene Vorgabe | [neueste Läufe](https://github.com/ringind/voiceport/actions/workflows/tests.yml) |
-| HACS Action auf GitHub grün | Nachweis | A | [neueste Läufe](https://github.com/ringind/voiceport/actions/workflows/hacs.yml), alle Prüfungen ohne `ignore` |
+| hassfest auf GitHub grün (`.github/workflows/hassfest.yml`) | Nachweis | F | [neueste Läufe](https://github.com/Nachklang-io/voiceport/actions/workflows/hassfest.yml) |
+| Tests auf GitHub grün (`.github/workflows/tests.yml`) | Nachweis | eigene Vorgabe | [neueste Läufe](https://github.com/Nachklang-io/voiceport/actions/workflows/tests.yml) |
+| HACS Action auf GitHub grün | Nachweis | A | [neueste Läufe](https://github.com/Nachklang-io/voiceport/actions/workflows/hacs.yml), alle Prüfungen ohne `ignore` |
 | Installation über HACS in sauberem HA | Nachweis laut HA.md | eigene Vorgabe | in Daniels HA über den Marketplace installiert. In leerem HA offen |
 
 Nur für den Standardkatalog zusätzlich (D): beide Actions ohne Fehler und ohne `ignore`, danach ein vollständiges GitHub-Release, Domain nicht in HA Core (auch nicht im nächsten Release), PR an `hacs/default` durch Eigentümer oder Hauptmitwirkende, alphabetisch einsortiert, von eigenem Branch und nicht von einem Organisationskonto. Die Prüfung dauert laut HACS Monate. Stand 2026-12-19 ist `voiceport` weder in HA Core (dev) noch in home-assistant/brands vergeben. Die Core-Aufnahme ist davon unabhängig.
@@ -669,9 +669,9 @@ Quellen: [Include default repositories](https://www.hacs.xyz/docs/publish/includ
 | Lässt sich als eigenes Repository hinzufügen | erfüllt, in Daniels HA so installiert |
 | Öffentlich, nicht archiviert, Beschreibung, Topics, Issues | erfüllt, über die GitHub-API gelesen |
 | Lizenz von GitHub erkannt und OSI-anerkannt | erfüllt, MIT |
-| HACS Action ohne Fehler und ohne `ignore` | erfüllt für 0.10.1: [Lauf](https://github.com/ringind/voiceport/actions/runs/50667118754) |
-| hassfest ohne Fehler | erfüllt für 0.10.1: [Lauf](https://github.com/ringind/voiceport/actions/runs/50667119402) |
-| Vollständiges Release nach bestandenen Actions | erfüllt, [0.10.1](https://github.com/ringind/voiceport/releases/tag/0.10.1). Derselbe Inhalt hatte vorher im Pull Request beide Actions bestanden |
+| HACS Action ohne Fehler und ohne `ignore` | erfüllt für 0.10.1: [Lauf](https://github.com/Nachklang-io/voiceport/actions/runs/50667118754) |
+| hassfest ohne Fehler | erfüllt für 0.10.1: [Lauf](https://github.com/Nachklang-io/voiceport/actions/runs/50667119402) |
+| Vollständiges Release nach bestandenen Actions | erfüllt, [0.10.1](https://github.com/Nachklang-io/voiceport/releases/tag/0.10.1). Derselbe Inhalt hatte vorher im Pull Request beide Actions bestanden |
 | Symbol in `brand/`, gültiges Manifest und `hacs.json` | erfüllt, `tests/test_hacs.py` und `tests/test_manifest.py` |
 | Domain nicht in HA Core | erfüllt, `voiceport` gibt es im Entwicklungszweig nicht |
 | Eingereicht vom Eigentümer, nicht von einer Organisation, aus einem eigenen Branch eines Forks | erfüllt, dort automatisch geprüft |
@@ -681,6 +681,7 @@ Quellen: [Include default repositories](https://www.hacs.xyz/docs/publish/includ
 - **Wartezeit:** HACS spricht von Monaten. 682 Pull Requests waren offen und bereit zur Prüfung, der älteste vom 2026-10-02. Einige vom 2026-12-13 wurden nach fünf Tagen übernommen.
 - **SHA-256 als Git-Format** ist im Code kein Hindernis: Der Katalog nutzt den Release-Tag, der Commit wird nur gekürzt angezeigt. Ein anderer Fall ist nicht bekannt, bewiesen ist es also nicht.
 - **Eingereicht** am 2026-12-20 mit Daniels Ja: [hacs/default 16859](https://github.com/hacs/default/pull/16859). Alle automatischen Prüfungen dort bestehen, die Durchsicht steht aus.
+- **Repo umgezogen** am 2026-12-27 von `ringind` zur Organisation `Nachklang-io` (Daniel). GitHub leitet die alten Repo-Links weiter, HACS folgt einem umbenannten Repo selbst (im Quelltext gelesen, nicht ausprobiert). Die alte Adresse des Web-Installers leitet GitHub nicht weiter. Die Zeile im Pull Request wurde am selben Tag auf `"Nachklang-io/voiceport"` geändert.
 
 ## CI: Beta von Home Assistant (T1, 2026-12-20)
 - **Ort:** `.github/workflows/beta.yml`, täglich 05:23 UTC und von Hand, Befehle wie in `tests/README.md`. Läuft auf GitHub erst, wenn er im Hauptbranch liegt.

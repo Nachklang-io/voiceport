@@ -147,7 +147,7 @@ def licenses(build: Path, project: dict) -> str:
         "The image as a whole is under the GNU GPL version 3 (text under \"ESPHome and\n"
         "home-assistant-voice-pe\"), because it is linked with ESPHome runtime code.\n"
         f"The complete source code is {SOURCE} in the same release:\n"
-        "https://github.com/ringind/voiceport/releases\n"
+        "https://github.com/Nachklang-io/voiceport/releases\n"
         "The wake word models (microWakeWord, Kevin Ahrendt) are under the Apache License 2.0.\n"
         "The Wi-Fi and Bluetooth libraries of Espressif are only available as binaries.\n"
         "There is no warranty, to the extent permitted by law.\n"

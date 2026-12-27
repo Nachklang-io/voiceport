@@ -25,7 +25,7 @@ Fired as soon as ESPHome wants to play the response (`TTS_END`, for long respons
 | `url` | Complete TTS URL from `TTS_END`, with an early start the same one from `RUN_START`. For announcements with custom media, the address of the ESPHome converter |
 | `v` | Version of the protocol, `"2"`. If it is missing, the device does not know the statuses `ready`, `lease` and `local` |
 
-The integration only accepts events of the configured device, requires non-empty fields and a URL of this HA instance under `/api/tts_proxy/` or, since card 41, under `/api/esphome/ffmpeg_proxy/<own device_id>/`. With every request the converter ends the previous one. The integration therefore loads the sound itself, exactly once, and passes it on to the player ([fast_path.md](https://github.com/ringind/voiceport/blob/main/docs/fast_path.md)). It ignores IDs it already knows.
+The integration only accepts events of the configured device, requires non-empty fields and a URL of this HA instance under `/api/tts_proxy/` or, since card 41, under `/api/esphome/ffmpeg_proxy/<own device_id>/`. With every request the converter ends the previous one. The integration therefore loads the sound itself, exactly once, and passes it on to the player ([fast_path.md](https://github.com/Nachklang-io/voiceport/blob/main/docs/fast_path.md)). It ignores IDs it already knows.
 
 ## Return channel: action `voiceport_status`
 In HA it is called `esphome.<device_name>_voiceport_status`, hyphens in the name become underscores. Parameters `id` and `status`, both text.

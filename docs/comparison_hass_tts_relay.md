@@ -1,5 +1,5 @@
 # Comparison with hass-tts-relay
-As of 2026-12-20, [Deutsch](de/comparison_hass_tts_relay.md). Compared: [charludo/hass-tts-relay](https://github.com/charludo/hass-tts-relay) version 0.2.0 (commit `23795d5` of 2026-11-27) with [ringind/voiceport](https://github.com/ringind/voiceport) 0.9.0. Read only, nothing taken over.
+As of 2026-12-20, [Deutsch](de/comparison_hass_tts_relay.md). Compared: [charludo/hass-tts-relay](https://github.com/charludo/hass-tts-relay) version 0.2.0 (commit `23795d5` of 2026-11-27) with [Nachklang-io/voiceport](https://github.com/Nachklang-io/voiceport) 0.9.0. Read only, nothing taken over.
 
 > **License:** hass-tts-relay is under **AGPL-3.0**. VoicePort is under MIT. Code from hass-tts-relay must therefore not be copied into VoicePort, otherwise VoicePort would have to be under the AGPL. Rebuilding ideas and behavior is allowed, the implementation must be written independently. All proposals below are meant that way.
 

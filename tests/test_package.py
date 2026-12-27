@@ -129,7 +129,7 @@ def test_marketplace_takes_only_integration(tmp_path: Path) -> None:
     files["hacs.json"] = (ROOT / "hacs.json").read_bytes()
     with zipfile.ZipFile(source, "w") as file:
         for name, content in files.items():
-            file.writestr(f"ringind-voiceport-0000000/{name}", content)
+            file.writestr(f"Nachklang-io-voiceport-0000000/{name}", content)
     target = tmp_path / "config" / "custom_components" / "voiceport"
     target.mkdir(parents=True)
     RepositoryArchive(source.read_bytes()).extract_directory(
