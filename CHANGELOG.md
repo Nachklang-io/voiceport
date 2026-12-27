@@ -1,5 +1,5 @@
 # Changelog
-The integration and the firmware share the same version. Details are in the respective [release](https://github.com/ringind/voiceport/releases). [Deutsch](docs/de/CHANGELOG.md)
+The integration and the firmware share the same version. Details are in the respective [release](https://github.com/Nachklang-io/voiceport/releases). [Deutsch](docs/de/CHANGELOG.md)
 
 ## 0.13.2 (2026-12-25)
 Firmware: flash again if you come from 0.12.2 or older, not after 0.13.0.
@@ -68,7 +68,7 @@ Firmware: no need to flash again. What is new has been tested on a computer, not
 
 ## 0.9.0 (2026-12-20)
 Firmware: no need to flash again.
-- **Firmware without building:** Every release now contains a finished image, and there is an [installer for the browser](https://ringind.github.io/voiceport/). You enter the Wi-Fi credentials after flashing, the image contains none. Building it yourself still works as before.
+- **Firmware without building:** Every release now contains a finished image, and there is an [installer for the browser](https://nachklang-io.github.io/voiceport/). You enter the Wi-Fi credentials after flashing, the image contains none. Building it yourself still works as before.
 - **Guides:** simpler installation in five steps, questions and answers, all limits in one table. All docs are up to date in English and German.
 - **English is now the main language** of the README, guides, changelog and code comments. German versions are in [README.de.md](README.de.md) and [docs/de](docs/de/README.md). The integration itself still follows the language of Home Assistant.
 

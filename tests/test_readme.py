@@ -97,10 +97,10 @@ def test_limits_match() -> None:
 
 def test_installer_link() -> None:
     """Both guides lead to the web installer, and the page leads back to the guides."""
-    link = "(https://ringind.github.io/voiceport/)"
+    link = "(https://nachklang-io.github.io/voiceport/)"
     assert link in README and link in README_DE
     page = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
-    base = "https://github.com/ringind/voiceport"
+    base = "https://github.com/Nachklang-io/voiceport"
     for anchor in re.findall(rf'"{base}#([^"]+)"', page):
         assert anchor in _anchors(README)
     for anchor in re.findall(rf'"{base}/blob/main/README\.de\.md#([^"]+)"', page):

@@ -1,5 +1,5 @@
 # Änderungsverlauf
-Integration und Firmware haben dieselbe Version. Details stehen beim jeweiligen [Release](https://github.com/ringind/voiceport/releases). Maßgeblich ist die [englische Fassung](../../CHANGELOG.md).
+Integration und Firmware haben dieselbe Version. Details stehen beim jeweiligen [Release](https://github.com/Nachklang-io/voiceport/releases). Maßgeblich ist die [englische Fassung](../../CHANGELOG.md).
 
 ## 0.13.2 (2026-12-25)
 Firmware: neu flashen, wenn du von 0.12.2 oder älter kommst, nach 0.13.0 nicht.
@@ -68,7 +68,7 @@ Firmware: neu flashen nicht nötig. Das Neue ist am Rechner geprüft, noch nicht
 
 ## 0.9.0 (2026-12-20)
 Firmware: neu flashen nicht nötig.
-- **Firmware ohne Selbstbau:** Jedes Release enthält jetzt ein fertiges Abbild, dazu gibt es einen [Installer für den Browser](https://ringind.github.io/voiceport/). Die WLAN-Daten gibst du nach dem Flashen ein, das Abbild enthält keine. Selbst bauen geht weiter wie bisher.
+- **Firmware ohne Selbstbau:** Jedes Release enthält jetzt ein fertiges Abbild, dazu gibt es einen [Installer für den Browser](https://nachklang-io.github.io/voiceport/). Die WLAN-Daten gibst du nach dem Flashen ein, das Abbild enthält keine. Selbst bauen geht weiter wie bisher.
 - **Anleitungen:** einfachere Installation in fünf Schritten, Fragen und Antworten, alle Grenzen in einer Tabelle. Alle Dokumente sind auf Deutsch und Englisch auf dem aktuellen Stand.
 - **Englisch ist jetzt Hauptsprache** von README, Anleitungen, Änderungsverlauf und Code-Kommentaren. Deutsche Fassungen stehen in der [README.de.md](../../README.de.md) und unter [docs/de](README.md). Die Integration selbst richtet sich weiter nach der Sprache von Home Assistant.
 

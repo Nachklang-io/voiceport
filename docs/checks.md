@@ -23,7 +23,7 @@ File `custom_components/voiceport/manifest.json`.
 | `domain` | Same as the folder name, unique, cannot be changed later | `voiceport` (not present in Core 2026.12.2) | M, H | `tests/test_manifest.py` |
 | `name` | Text, product name without the suffix "Local" | `VoicePort` | M, H | `tests/test_manifest.py` |
 | `version` | Required for custom integrations, valid for AwesomeVersion (e.g. SemVer). Without a valid version HA does not load the integration | SemVer, scheme see "Packages" | M, H, L | `tests/test_manifest.py` |
-| `documentation` | https URL, not under www.home-assistant.io/integrations | `https://github.com/ringind/voiceport` | H | set, repo public |
+| `documentation` | https URL, not under www.home-assistant.io/integrations | `https://github.com/Nachklang-io/voiceport` | H | set, repo public |
 | `codeowners` | List, present according to hassfest. Own GitHub name recommended | `["@ringind"]` | M, H | `tests/test_manifest.py` |
 | `iot_class` | One of the six values from M, if missing hassfest reports an error | `local_push`, see below | M, H | `tests/test_manifest.py` |
 
@@ -107,9 +107,9 @@ Cannot be fulfilled by files in the project. Evidence through GitHub in each cas
 | Description and topics set | Required | G, V | fulfilled 2026-12-19 |
 | Issues enabled, repo not archived | Required for a passing HACS Action | D, V | fulfilled 2026-12-19 |
 | License chosen, recognized by GitHub and OSI-approved. The owner makes the choice | Required for a passing HACS Action | D, V | fulfilled 2026-12-19: MIT, see "Releases" |
-| hassfest green on GitHub (`.github/workflows/hassfest.yml`) | Evidence | F | [latest runs](https://github.com/ringind/voiceport/actions/workflows/hassfest.yml) |
-| Tests green on GitHub (`.github/workflows/tests.yml`) | Evidence | own rule | [latest runs](https://github.com/ringind/voiceport/actions/workflows/tests.yml) |
-| HACS Action green on GitHub | Evidence | A | [latest runs](https://github.com/ringind/voiceport/actions/workflows/hacs.yml), all checks without `ignore` |
+| hassfest green on GitHub (`.github/workflows/hassfest.yml`) | Evidence | F | [latest runs](https://github.com/Nachklang-io/voiceport/actions/workflows/hassfest.yml) |
+| Tests green on GitHub (`.github/workflows/tests.yml`) | Evidence | own rule | [latest runs](https://github.com/Nachklang-io/voiceport/actions/workflows/tests.yml) |
+| HACS Action green on GitHub | Evidence | A | [latest runs](https://github.com/Nachklang-io/voiceport/actions/workflows/hacs.yml), all checks without `ignore` |
 | Installation through HACS in a clean HA | Evidence according to HA.md | own rule | installed in Daniel's HA through the Marketplace. Open in an empty HA |
 
 Additionally, only for the default catalog (D): both actions without errors and without `ignore`, then a full GitHub release, domain not in HA Core (nor in the next release), PR to `hacs/default` by the owner or a main contributor, sorted alphabetically, from an own branch and not from an organization account. According to HACS the review takes months. As of 2026-12-19, `voiceport` is taken neither in HA Core (dev) nor in home-assistant/brands. Inclusion in Core is independent of this.
@@ -669,9 +669,9 @@ Sources: [Include default repositories](https://www.hacs.xyz/docs/publish/includ
 | Can be added as a custom repository | fulfilled, installed that way in Daniel's HA |
 | Public, not archived, description, topics, issues | fulfilled, read through the GitHub API |
 | License recognized by GitHub and OSI-approved | fulfilled, MIT |
-| HACS Action without errors and without `ignore` | fulfilled for 0.10.1: [run](https://github.com/ringind/voiceport/actions/runs/50667118754) |
-| hassfest without errors | fulfilled for 0.10.1: [run](https://github.com/ringind/voiceport/actions/runs/50667119402) |
-| Full release after the actions passed | fulfilled, [0.10.1](https://github.com/ringind/voiceport/releases/tag/0.10.1). The same content had passed both actions in the pull request before |
+| HACS Action without errors and without `ignore` | fulfilled for 0.10.1: [run](https://github.com/Nachklang-io/voiceport/actions/runs/50667118754) |
+| hassfest without errors | fulfilled for 0.10.1: [run](https://github.com/Nachklang-io/voiceport/actions/runs/50667119402) |
+| Full release after the actions passed | fulfilled, [0.10.1](https://github.com/Nachklang-io/voiceport/releases/tag/0.10.1). The same content had passed both actions in the pull request before |
 | Icon in `brand/`, valid manifest and `hacs.json` | fulfilled, `tests/test_hacs.py` and `tests/test_manifest.py` |
 | Domain not in HA Core | fulfilled, `voiceport` is not in the development branch |
 | Submitted by the owner, not by an organization, from an own branch of a fork | fulfilled, checked there automatically |
@@ -681,6 +681,7 @@ Sources: [Include default repositories](https://www.hacs.xyz/docs/publish/includ
 - **Waiting time:** HACS speaks of months. 682 pull requests were open and ready for review, the oldest from 2026-10-02. Some from 2026-12-13 were merged after five days.
 - **SHA-256 as the Git format** is no obstacle in the code: the catalog uses the release tag, and the commit is only shown in short form. No other case is known, so this is not proven.
 - **Submitted** on 2026-12-20 with Daniel's yes: [hacs/default 16859](https://github.com/hacs/default/pull/16859). All automatic checks there pass, the review is pending.
+- **Repository moved** on 2026-12-27 from `ringind` to the organization `Nachklang-io` (Daniel). GitHub forwards the old repository links, HACS follows a renamed repository by itself (read in its source, not tried). GitHub does not forward the old address of the web installer. The line in the pull request was changed to `"Nachklang-io/voiceport"` the same day.
 
 ## CI: beta of Home Assistant (T1, 2026-12-20)
 - **Location:** `.github/workflows/beta.yml`, daily at 05:23 UTC and by hand, commands as in `tests/README.md`. Runs on GitHub only once it is on the main branch.
